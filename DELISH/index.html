@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Math Paper Results</title>
+</head>
+<body>
+    <h2>Enter Mathematics Results</h2>
+    <form id="marksForm">
+        <label>Student Name:</label><br>
+        <input type="text" id="name" required><br><br>
+        
+        <label>Math Marks (0-100):</label><br>
+        <input type="number" id="marks" min="0" max="100" required><br><br>
+        
+        <button type="button" onclick="submitMarks()">Submit</button>
+    </form>
+
+    <script>
+        function submitMarks() {
+            let name = document.getElementById('name').value;
+            let marks = document.getElementById('marks').value;
+            alert("Results Submitted: " + name + " - " + marks);
+            // Here you would send data to a backend (e.g., PHP, Flask)
+        }
+    </script>
+</body>
+</html>
